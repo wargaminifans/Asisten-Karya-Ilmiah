@@ -1,0 +1,6 @@
+{
+  "name": "Asisten Karya Ilmiah AI",
+  "description": "Asisten penulisan karya ilmiah berbasis Gemini AI untuk merangkum poin penting, memeriksa tata bahasa akademis, dan menganalisis struktur sitasi dengan antarmuka multi-tab responsif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
